@@ -145,17 +145,4 @@ leads to significantly improved image quality and feature extraction.
 
 <p align="center">
 <strong>Rasyidah Khairiah Binti Md Raffae</strong><br>
-CDS6334 — Visual Information Processing<br>
-Multimedia University (MMU)
-</p>
 
----
-
-## ⭐ Acknowledgements
-
-- OpenCV Documentation  
-- Gonzalez & Woods — *Digital Image Processing*  
-- Canny (1986) Edge Detection Algorithm  
-- Tomasi & Manduchi — Bilateral Filtering  
-
----
